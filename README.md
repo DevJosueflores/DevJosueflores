@@ -40,7 +40,9 @@ Auditoria de contratos e projetos blockchain com apoio de IA.
 
 ## 🐉 O dragão dos commits
 
-![Dragão voando sobre os commits](dragon-commits.gif)
+![Dragão cuspindo fogo sobre os commits](dragon-fire.gif)
+
+[Vídeo do dragão (MP4)](dragon-fire.mp4)
 
 O dragão nasce do rastro e vai se formando enquanto voa sobre os commits.
 
