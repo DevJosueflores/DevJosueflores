@@ -4,7 +4,6 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/DevJosueflores?style=flat-square)](https://github.com/DevJosueflores?tab=followers)
 [![GitHub stars](https://img.shields.io/github/stars/DevJosueflores?style=flat-square)](https://github.com/DevJosueflores?tab=repositories)
-[![Profile views](https://komarev.com/ghpvc/?username=DevJosueflores&color=FFC800&style=flat-square)](https://github.com/DevJosueflores)
 
 ## 👋 Sobre mim
 
@@ -39,14 +38,10 @@ Auditoria de contratos e projetos blockchain com apoio de IA.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 
-## 🏆 Troféus
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=DevJosueflores&theme=flat&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
-
 ## 📊 Estatísticas
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=DevJosueflores&show_icons=true&theme=default)](https://github.com/DevJosueflores)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DevJosueflores&layout=compact)](https://github.com/DevJosueflores)
+- **Projetos públicos:** Banana ADM, Chain-Audit-AI-1.0 e este perfil
+- **Foco:** ferramentas úteis, públicas e bem documentadas
 
 ## 📬 Contato — recrutadores
 
