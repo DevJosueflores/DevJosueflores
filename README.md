@@ -38,6 +38,12 @@ Auditoria de contratos e projetos blockchain com apoio de IA.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 
+## 🐉 O dragão dos commits
+
+![Dragão voando sobre os commits](dragon-commits.svg)
+
+O dragão nasce do rastro e vai se formando enquanto voa sobre os commits.
+
 ## 📊 Estatísticas
 
 - **Projetos públicos:** Banana ADM, Chain-Audit-AI-1.0 e este perfil
