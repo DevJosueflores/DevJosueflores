@@ -21,7 +21,7 @@ Linter de segurança em Python, zero dependências, para contratos **Scrypto (Ra
 - **Tecnologias:** Python
 
 ### 💿 Nelex OS
-Remaster do **Zorin OS 18 Core** (Ubuntu 24.04) com identidade própria: Brave como navegador padrão, tema claro e tela de boot personalizados e um conjunto de ferramentas de pentest Wi-Fi. A ISO é montada automaticamente pelo GitHub Actions e está publicada para download.
+Sistema operacional leve com identidade própria: Brave como navegador padrão, tema claro e tela de boot personalizados e um conjunto de ferramentas de pentest Wi-Fi. A ISO é montada automaticamente pelo GitHub Actions e está publicada para download.
 
 - **Repositório:** [DevJosueflores/Nelex-OS](https://github.com/DevJosueflores/Nelex-OS)
 - **Download:** [Nelex OS v1.0.0](https://github.com/DevJosueflores/Nelex-OS/releases/tag/v1.0.0)
