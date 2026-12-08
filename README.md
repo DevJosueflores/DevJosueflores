@@ -24,7 +24,7 @@ Linter de segurança em Python, zero dependências, para contratos **Scrypto (Ra
 Sistema operacional leve com identidade própria: Brave como navegador padrão, tema claro e tela de boot personalizados e um conjunto de ferramentas de pentest Wi-Fi. A ISO é montada automaticamente pelo GitHub Actions e está publicada para download.
 
 - **Repositório:** [DevJosueflores/Nelex-OS](https://github.com/DevJosueflores/Nelex-OS)
-- **Download:** [Nelex OS v1.0.0](https://github.com/DevJosueflores/Nelex-OS/releases/tag/v1.0.0)
+- **Download de teste:** [Nelex OS 45.0](https://github.com/DevJosueflores/Nelex-OS/actions/runs/48116229106) — build gerado, ainda sem boot validado
 - **Tecnologias:** Shell, GitHub Actions
 
 ## 🛠️ Tecnologias
