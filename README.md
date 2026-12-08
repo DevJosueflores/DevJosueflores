@@ -9,23 +9,23 @@
 
 - 🧑‍💻 Blockchain Developer
 - 📍 Porto Alegre, Rio Grande do Sul, Brasil
-- 🍌 Criador do **Banana ADM** — painel de gestão financeira
+- 🛡️ Criador do **chain-guard** — linter de segurança para contratos Radix (Scrypto) e Supra (Move)
 - 📈 Foco em projetos reais, públicos e bem documentados
 
 ## 🚀 Projetos em destaque
 
-### 🍌 Banana ADM
-Painel administrativo de gestão financeira — clientes, entradas e saídas, quem deve, quem não pagou e quem já pagou. Versão web, versão mobile e programa para Windows, com instalador `.exe`.
+### 🛡️ chain-guard
+Linter de segurança em Python, zero dependências, para contratos **Scrypto (Radix)** e **Move (Supra)**. São 12 regras de segurança com severidade, linha exata do problema e sugestão de correção, varredura inteligente do diretório do projeto e relatórios em texto e JSON — pronto para rodar em CI.
 
-- **Repositório:** [DevJosueflores/Banana-adm](https://github.com/DevJosueflores/Banana-adm)
-- **Site:** https://DevJosueflores.github.io/Banana-adm/
-- **Versão mobile:** https://DevJosueflores.github.io/Banana-adm/mobile/
-- **Tecnologias:** HTML, CSS, JavaScript
+- **Repositório:** [DevJosueflores/chain-guard](https://github.com/DevJosueflores/chain-guard)
+- **Tecnologias:** Python
 
-### 🔗 Chain-Audit-AI-1.0
-Auditoria de contratos e projetos blockchain com apoio de IA.
+### 💿 Nelex OS
+Remaster do **Zorin OS 18 Core** (Ubuntu 24.04) com identidade própria: Brave como navegador padrão, tema claro e tela de boot personalizados e um conjunto de ferramentas de pentest Wi-Fi. A ISO é montada automaticamente pelo GitHub Actions e está publicada para download.
 
-- **Repositório:** [DevJosueflores/Chain-Audit-AI-1.0](https://github.com/DevJosueflores/Chain-Audit-AI-1.0)
+- **Repositório:** [DevJosueflores/Nelex-OS](https://github.com/DevJosueflores/Nelex-OS)
+- **Download:** [Nelex OS v1.0.0](https://github.com/DevJosueflores/Nelex-OS/releases/tag/v1.0.0)
+- **Tecnologias:** Shell, GitHub Actions
 
 ## 🛠️ Tecnologias
 
@@ -46,7 +46,7 @@ O Pac-Man corre entre os commits, comendo os quadradinhos, com os fantasminhas p
 
 ## 📊 Estatísticas
 
-- **Projetos públicos:** Banana ADM, Chain-Audit-AI-1.0 e este perfil
+- **Projetos públicos:** chain-guard, Nelex OS e este perfil
 - **Foco:** ferramentas úteis, públicas e bem documentadas
 
 ## 📬 Contato — recrutadores
@@ -55,4 +55,4 @@ O Pac-Man corre entre os commits, comendo os quadradinhos, com os fantasminhas p
 - **GitHub:** [github.com/DevJosueflores](https://github.com/DevJosueflores)
 - **Instagram:** [@josueflores.oficial](https://instagram.com/josueflores.oficial)
 
-Estou aberto a oportunidades, projetos e parcerias. Se viu o Banana ADM ou outro projeto meu e quer conversar, me chama no e-mail.
+Estou aberto a oportunidades, projetos e parcerias. Se viu o chain-guard, o Nelex OS ou outro projeto meu e quer conversar, me chama no e-mail.
