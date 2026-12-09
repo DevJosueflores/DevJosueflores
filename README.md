@@ -20,12 +20,12 @@ Linter de segurança em Python, zero dependências, para contratos **Scrypto (Ra
 - **Repositório:** [DevJosueflores/chain-guard](https://github.com/DevJosueflores/chain-guard)
 - **Tecnologias:** Python
 
-### 💿 Nelex OS
-Sistema operacional leve com identidade própria: Brave como navegador padrão, tema claro e tela de boot personalizados e um conjunto de ferramentas de pentest Wi-Fi. A ISO é montada automaticamente pelo GitHub Actions e está publicada para download.
+### 🔭 James Webb Star Chain
+Preservação descentralizada e proveniência para registros do **James Webb Space Telescope**: arquivos científicos permanecem em réplicas, enquanto hashes SHA-256, metadados e localizações são registrados em um ledger encadeado por hash para verificação pública e recuperação confiável.
 
-- **Repositório:** [DevJosueflores/Nelex-OS](https://github.com/DevJosueflores/Nelex-OS)
-- **Download de teste:** [Nelex OS 45.0](https://github.com/DevJosueflores/Nelex-OS/actions/runs/48116229106) — build gerado, ainda sem boot validado
-- **Tecnologias:** Shell, GitHub Actions
+- **Repositório:** [DevJosueflores/james-webb-star-chain](https://github.com/DevJosueflores/james-webb-star-chain)
+- **Contribua:** [issues abertas para a comunidade](https://github.com/DevJosueflores/james-webb-star-chain/issues)
+- **Tecnologias:** Python, SHA-256, blockchain/DLT
 
 ## 🛠️ Tecnologias
 
@@ -46,7 +46,7 @@ O Pac-Man corre entre os commits, comendo os quadradinhos, com os fantasminhas p
 
 ## 📊 Estatísticas
 
-- **Projetos públicos:** chain-guard, Nelex OS e este perfil
+- **Projetos públicos:** chain-guard, James Webb Star Chain e este perfil
 - **Foco:** ferramentas úteis, públicas e bem documentadas
 
 ## 📬 Contato — recrutadores
@@ -55,4 +55,4 @@ O Pac-Man corre entre os commits, comendo os quadradinhos, com os fantasminhas p
 - **GitHub:** [github.com/DevJosueflores](https://github.com/DevJosueflores)
 - **Instagram:** [@josueflores.oficial](https://instagram.com/josueflores.oficial)
 
-Estou aberto a oportunidades, projetos e parcerias. Se viu o chain-guard, o Nelex OS ou outro projeto meu e quer conversar, me chama no e-mail.
+Estou aberto a oportunidades, projetos e parcerias. Se viu o chain-guard, o James Webb Star Chain ou outro projeto meu e quer conversar, me chama no e-mail.
