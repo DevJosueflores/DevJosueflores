@@ -21,6 +21,9 @@ Linter de segurança em Python, zero dependências, para contratos **Scrypto (Ra
 - **Tecnologias:** Python
 
 ### 🔭 James Webb Star Chain
+
+[![James Webb Star Chain architecture loop](https://raw.githubusercontent.com/DevJosueflores/james-webb-star-chain/main/docs/architecture-loop.gif)](https://github.com/DevJosueflores/james-webb-star-chain)
+
 Preservação descentralizada e proveniência para registros do **James Webb Space Telescope**: arquivos científicos permanecem em réplicas, enquanto hashes SHA-256, metadados e localizações são registrados em um ledger encadeado por hash para verificação pública e recuperação confiável.
 
 - **Repositório:** [DevJosueflores/james-webb-star-chain](https://github.com/DevJosueflores/james-webb-star-chain)
