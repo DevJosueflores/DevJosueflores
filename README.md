@@ -52,6 +52,22 @@ O Pac-Man corre entre os commits, comendo os quadradinhos, com os fantasminhas p
 - **Projetos públicos:** chain-guard, James Webb Star Chain e este perfil
 - **Foco:** ferramentas úteis, públicas e bem documentadas
 
+## 💜 Apoie meu trabalho
+
+Se meus projetos open source foram úteis para você e quiser apoiar o desenvolvimento, você pode fazer uma doação via **Solana** escaneando o QR Code abaixo:
+
+<p align="center">
+  <img src="assets/solana-donation-qr.jpg" alt="QR Code para doação via Solana" width="280">
+</p>
+
+**Endereço Solana:**
+
+```text
+3712ufeQC3AbwpphoTdAtxiQ4Jw2gSMHBCeDPTHXfW3G
+```
+
+> ⚠️ Envie somente pela rede **Solana** e confira o endereço completo antes de confirmar a transação.
+
 ## 📬 Contato — recrutadores
 
 - **E-mail:** devjosueflores@gmail.com
