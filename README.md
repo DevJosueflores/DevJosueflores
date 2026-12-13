@@ -72,6 +72,5 @@ Se meus projetos open source foram úteis para você e quiser apoiar o desenvolv
 
 - **E-mail:** devjosueflores@gmail.com
 - **GitHub:** [github.com/DevJosueflores](https://github.com/DevJosueflores)
-- **Instagram:** [@josueflores.oficial](https://instagram.com/josueflores.oficial)
 
 Estou aberto a oportunidades, projetos e parcerias. Se viu o chain-guard, o James Webb Star Chain ou outro projeto meu e quer conversar, me chama no e-mail.
